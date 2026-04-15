@@ -119,3 +119,9 @@ reason — we don't make you parse `"; "`-joined strings.
 ## License
 
 MIT. See `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/a-150-line-fastapi-service-for-is-today-a-holiday-3m8a
+<!-- /sen-publish:links -->
